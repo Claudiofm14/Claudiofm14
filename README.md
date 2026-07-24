@@ -11,13 +11,13 @@
 
 ---
 
-## Sobre mÃ­
+## Sobre mi­
 
 - Actualmente profundizando mis conocimientos en desarrollo web y Python.
 - Me entusiasma transformar ideas en aplicaciones Ãºtiles y bien cuidadas.
 - Busco seguir aprendiendo, colaborar en proyectos y sumar experiencia profesional.
 
-## TecnologÃ­as
+## Tecnologias
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,react,vite,python,html,css,git,github" alt="JavaScript, React, Vite, Python, HTML, CSS, Git y GitHub" />
@@ -27,12 +27,12 @@
 
 ### [TiendaFutbol](https://github.com/Claudiofm14/TiendaFutbol)
 
-AplicaciÃ³n web de una tienda de camisetas del fÃºtbol argentino.
+Aplicación web de una tienda de camisetas del futbol argentino.
 
 - Desarrollada con React y Vite.
-- CatÃ¡logo de productos y vista de detalle.
+- Catalogo de productos y vista de detalle.
 - Carrito de compras gestionado con Context API.
-- NavegaciÃ³n por categorÃ­as y diseÃ±o adaptable.
+- Navegacion por categorÃ­as y diseÃ±o adaptable.
 
 ## Contacto
 
