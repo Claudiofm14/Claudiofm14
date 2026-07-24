@@ -1,7 +1,7 @@
-<h1 align="center">Hola, soy Claudio FernÃ¡ndez ðŸ‘‹</h1>
+<h1 align="center">Hola, soy Claudio Ferrario</h1>
 
 <p align="center">
-  Desarrollador en formaciÃ³n orientado al desarrollo web.<br>
+  Desarrollador en formación orientado al desarrollo web.<br>
   Me interesa crear experiencias digitales claras, funcionales y centradas en las personas.
 </p>
 
