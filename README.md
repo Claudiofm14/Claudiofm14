@@ -21,7 +21,7 @@
 ## Sobre mi­
 
 - Actualmente profundizando mis conocimientos en desarrollo web y Python.
-- Me entusiasma transformar ideas en aplicaciones Ãºtiles y bien cuidadas.
+- Me entusiasma transformar ideas en aplicaciones útiles y bien cuidadas.
 - Busco seguir aprendiendo, colaborar en proyectos y sumar experiencia profesional.
 
 ## Tecnologias
@@ -39,15 +39,15 @@ Aplicación web de una tienda de camisetas del futbol argentino.
 - Desarrollada con React y Vite.
 - Catalogo de productos y vista de detalle.
 - Carrito de compras gestionado con Context API.
-- Navegacion por categorÃ­as y diseÃ±o adaptable.
+- Navegacion por categorias y diseño adaptable.
 
 ## Contacto
 
 <p>
   <a href="https://github.com/Claudiofm14">GitHub</a>
-  Â·
+  --
   <a href="mailto:TU_EMAIL@ejemplo.com">Email</a>
-  Â·
+  --
   <a href="https://www.linkedin.com/in/TU_USUARIO">LinkedIn</a>
 </p>
 
