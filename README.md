@@ -5,45 +5,82 @@
 
 
 
-<h1 align="center">Hola, soy Claudio Ferrario Mendoza</h1>
+<div align="center">
+
+# 👋 ¡Hola! Soy Claudio Ferrario Mendoza
+
+### 💻 Full Stack Developer | React • TypeScript • Node.js • Python
+
+
+
+---
+
+## 🚀 Sobre mí
+
+💡 Soy desarrollador Full Stack en formación, apasionado por crear aplicaciones web modernas, intuitivas y escalables.
+
+Actualmente estoy finalizando la **Tecnicatura en Programación** y continúo mi formación en Informática, mientras desarrollo proyectos personales y académicos para seguir creciendo profesionalmente.
+
+- 🌱 Aprendiendo continuamente nuevas tecnologías.
+- 💻 Desarrollo Frontend y Backend.
+- 🎯 Buscando mi primera oportunidad profesional como desarrollador.
+- 📍 Buenos Aires, Argentina.
+
+---
+
+# 🛠 Tecnologías
 
 <p align="center">
-  Desarrollador en formación orientado al desarrollo web.<br>
-  Me interesa crear experiencias digitales claras, funcionales y centradas en las personas.
-</p>
 
-<p align="center">
-  <a href="https://github.com/Claudiofm14?tab=repositories">Ver proyectos</a>
+<img src="https://skillicons.dev/icons?i=javascript,typescript,react,nodejs,express,python,java,bootstrap,git,github,docker,vscode" />
+
 </p>
 
 ---
 
-## Sobre mi­
+# 🔥 GitHub Streak
 
-- Actualmente profundizando mis conocimientos en desarrollo web y Python.
-- Me entusiasma transformar ideas en aplicaciones útiles y bien cuidadas.
-- Busco seguir aprendiendo, colaborar en proyectos y sumar experiencia profesional.
+<p align="center">
 
-## Tecnologias
+<img src="https://streak-stats.demolab.com?user=Claudiofm14&theme=tokyonight&hide_border=true"/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,react,vite,python,html,css,git,github" alt="JavaScript, React, Vite, Python, HTML, CSS, Git y GitHub" />
 </p>
 
-## Proyecto destacado
+---
 
-### [TiendaFutbol](https://github.com/Claudiofm14/TiendaFutbol)
+# 🚀 Proyectos destacados
 
-Aplicación web de una tienda de camisetas del futbol argentino.
+| Proyecto | Descripción | Tecnologías |
+|-----------|-------------|-------------|
+| ⚽ TiendaFutbol | E-commerce desarrollado en React | React · JavaScript |
+| 🐍 Proyecto-final-python | Proyecto académico desarrollado en Python | Python |
+| 🌐 Portfolio | Perfil profesional y proyectos personales | HTML · CSS · JavaScript |
 
-- Desarrollada con React y Vite.
-- Catalogo de productos y vista de detalle.
-- Carrito de compras gestionado con Context API.
-- Navegacion por categorias y diseño adaptable.
+---
 
-## Contacto
+# 📫 Contacto
 
-<p>
+<p align="center">
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:claudioferrariomendoza@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### ⭐ Gracias por visitar mi perfil ⭐
+
+*"Siempre aprendiendo, siempre construyendo."*
+
+</div>
   <a href="https://github.com/Claudiofm14">GitHub</a>
   --
   <a href="mailto:TU_EMAIL@ejemplo.com">Email</a>
