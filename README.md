@@ -1,3 +1,10 @@
+
+<p align="center">
+  <img width="2172" height="724" alt="ChatGPT Image 26 jul 2026, 18_34_10" src="https://github.com/user-attachments/assets/e632a30d-22c8-41e1-811a-f8fdfbbaab8a" />
+</p>
+
+
+
 <h1 align="center">Hola, soy Claudio Ferrario</h1>
 
 <p align="center">
