@@ -5,7 +5,7 @@
 
 
 
-<h1 align="center">Hola, soy Claudio Ferrario</h1>
+<h1 align="center">Hola, soy Claudio Ferrario Mendoza</h1>
 
 <p align="center">
   Desarrollador en formación orientado al desarrollo web.<br>
