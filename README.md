@@ -7,7 +7,7 @@
 
 <div align="center">
 
-# 👋 ¡Hola! Soy Claudio Ferrario Mendoza
+# 👋 ¡Hola! Soy Claudiofm14
 
 ### 💻 Full Stack Developer | React • TypeScript • Node.js • Python
 
@@ -17,16 +17,20 @@
 
 ## 🚀 Sobre mí
 
-💡 Soy desarrollador Full Stack en formación, apasionado por crear aplicaciones web modernas, intuitivas y escalables.
+💡 **Desarrollador Full Stack en formación** apasionado por crear aplicaciones web modernas, intuitivas y escalables.
 
 Actualmente estoy finalizando la **Tecnicatura en Programación** y continúo mi formación en Informática, mientras desarrollo proyectos personales y académicos para seguir creciendo profesionalmente.
 
-- 🌱 Aprendiendo continuamente nuevas tecnologías.
-- 💻 Desarrollo Frontend y Backend.
-- 🎯 Buscando mi primera oportunidad profesional como desarrollador.
-- 📍 Buenos Aires, Argentina.
+<br />
 
----
+<div align="center">
+
+| 🌱 Aprendizaje | 💻 Desarrollo | 🎯 Objetivo | 📍 Ubicación |
+| :-: | :-: | :-: | :-: |
+| En constante formación | Frontend & Backend | Primera oportunidad laboral | Buenos Aires, Argentina |
+
+</div>
+
 
 # 🛠 Tecnologías
 
